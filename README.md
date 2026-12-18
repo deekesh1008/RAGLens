@@ -19,7 +19,7 @@ Python 3.12, FastAPI, LangChain, FAISS, Sentence Transformers, Groq, Streamlit, 
 ## Installation
 
 ```powershell
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/deekesh1008/RAGLens.git
 cd RAGLens
 python -m venv venv
 .\venv\Scripts\Activate.ps1
