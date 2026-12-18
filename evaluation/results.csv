@@ -1,0 +1,2 @@
+run_id,dataset,num_evaluated_questions,retrieval_hit_rate,faithfulness,failed_evaluation_count
+a55db70fe1d840f785e8d2af7039f4c6,all,53,1.0,0.8816093326962893,7

@@ -1,0 +1,690 @@
+[
+  {
+    "id": "DEV-001",
+    "question": "What is the current policy for employee onboarding?",
+    "expected_answer": "New employees must complete HR induction within five working days and security induction within ten working days. The onboarding checklist includes bank details, emergency contacts, device acknowledgement, and mandatory policy training.",
+    "relevant_document_ids": [
+      "POL-001"
+    ],
+    "expected_supporting_evidence": "New employees must complete HR induction within five working days and security induction within ten working days. The onboarding checklist includes bank details, emergency contacts, device acknowledgement, and mandatory policy training.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-002",
+    "question": "Is employee onboarding subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "New employees must complete HR induction within five working days and security induction within ten working days. The onboarding checklist includes bank details, emergency contacts, device acknowledgement, and mandatory policy training.",
+    "relevant_document_ids": [
+      "POL-001"
+    ],
+    "expected_supporting_evidence": "New employees must complete HR induction within five working days and security induction within ten working days. The onboarding checklist includes bank details, emergency contacts, device acknowledgement, and mandatory policy training.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-003",
+    "question": "What is the current policy for annual leave?",
+    "expected_answer": "Full-time employees receive 20 paid annual leave days per leave year. Requests of three or more days require 15 calendar days notice and manager approval. Unused leave may be carried forward up to five days into the next year.",
+    "relevant_document_ids": [
+      "POL-002"
+    ],
+    "expected_supporting_evidence": "Full-time employees receive 20 paid annual leave days per leave year. Requests of three or more days require 15 calendar days notice and manager approval. Unused leave may be carried forward up to five days into the next year.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-004",
+    "question": "Is annual leave subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Full-time employees receive 20 paid annual leave days per leave year. Requests of three or more days require 15 calendar days notice and manager approval. Unused leave may be carried forward up to five days into the next year.",
+    "relevant_document_ids": [
+      "POL-002"
+    ],
+    "expected_supporting_evidence": "Full-time employees receive 20 paid annual leave days per leave year. Requests of three or more days require 15 calendar days notice and manager approval. Unused leave may be carried forward up to five days into the next year.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-005",
+    "question": "What is the current policy for sick leave?",
+    "expected_answer": "Employees receive 12 paid sick leave days per year. Absences beyond two consecutive working days require a medical certificate. Sick leave is not deducted from annual leave unless approved by HR.",
+    "relevant_document_ids": [
+      "POL-003"
+    ],
+    "expected_supporting_evidence": "Employees receive 12 paid sick leave days per year. Absences beyond two consecutive working days require a medical certificate. Sick leave is not deducted from annual leave unless approved by HR.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-006",
+    "question": "Is sick leave subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees receive 12 paid sick leave days per year. Absences beyond two consecutive working days require a medical certificate. Sick leave is not deducted from annual leave unless approved by HR.",
+    "relevant_document_ids": [
+      "POL-003"
+    ],
+    "expected_supporting_evidence": "Employees receive 12 paid sick leave days per year. Absences beyond two consecutive working days require a medical certificate. Sick leave is not deducted from annual leave unless approved by HR.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-007",
+    "question": "What is the current policy for casual leave?",
+    "expected_answer": "Employees may take up to six casual leave days in a year. Casual leave is normally for unexpected personal needs and should be requested at least one working day in advance. It cannot be combined with annual leave.",
+    "relevant_document_ids": [
+      "POL-004"
+    ],
+    "expected_supporting_evidence": "Employees may take up to six casual leave days in a year. Casual leave is normally for unexpected personal needs and should be requested at least one working day in advance. It cannot be combined with annual leave.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-008",
+    "question": "Is casual leave subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees may take up to six casual leave days in a year. Casual leave is normally for unexpected personal needs and should be requested at least one working day in advance. It cannot be combined with annual leave.",
+    "relevant_document_ids": [
+      "POL-004"
+    ],
+    "expected_supporting_evidence": "Employees may take up to six casual leave days in a year. Casual leave is normally for unexpected personal needs and should be requested at least one working day in advance. It cannot be combined with annual leave.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-009",
+    "question": "What is the current policy for remote work?",
+    "expected_answer": "Eligible employees may work remotely up to two days per week with manager approval. Requests must be submitted before 17:00 on the preceding workday. A legacy policy dated 2022 allowed three remote days; it is superseded and may not be used for current decisions.",
+    "relevant_document_ids": [
+      "POL-005"
+    ],
+    "expected_supporting_evidence": "Eligible employees may work remotely up to two days per week with manager approval. Requests must be submitted before 17:00 on the preceding workday. A legacy policy dated 2022 allowed three remote days; it is superseded and may not be used for current decisions.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-010",
+    "question": "Is remote work subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Eligible employees may work remotely up to two days per week with manager approval. Requests must be submitted before 17:00 on the preceding workday. A legacy policy dated 2022 allowed three remote days; it is superseded and may not be used for current decisions.",
+    "relevant_document_ids": [
+      "POL-005"
+    ],
+    "expected_supporting_evidence": "Eligible employees may work remotely up to two days per week with manager approval. Requests must be submitted before 17:00 on the preceding workday. A legacy policy dated 2022 allowed three remote days; it is superseded and may not be used for current decisions.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-011",
+    "question": "What is the current policy for hybrid work?",
+    "expected_answer": "The standard hybrid schedule is three in-office days and two flexible days per week. Employees with customer-facing duties may follow a team calendar approved by their director.",
+    "relevant_document_ids": [
+      "POL-006"
+    ],
+    "expected_supporting_evidence": "The standard hybrid schedule is three in-office days and two flexible days per week. Employees with customer-facing duties may follow a team calendar approved by their director.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-012",
+    "question": "Is hybrid work subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "The standard hybrid schedule is three in-office days and two flexible days per week. Employees with customer-facing duties may follow a team calendar approved by their director.",
+    "relevant_document_ids": [
+      "POL-006"
+    ],
+    "expected_supporting_evidence": "The standard hybrid schedule is three in-office days and two flexible days per week. Employees with customer-facing duties may follow a team calendar approved by their director.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-013",
+    "question": "What is the current policy for working hours?",
+    "expected_answer": "Core working hours are 10:00 to 16:00 from Monday to Friday. Employees should complete 40 hours per week unless an approved reduced schedule applies.",
+    "relevant_document_ids": [
+      "POL-007"
+    ],
+    "expected_supporting_evidence": "Core working hours are 10:00 to 16:00 from Monday to Friday. Employees should complete 40 hours per week unless an approved reduced schedule applies.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-014",
+    "question": "Is working hours subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Core working hours are 10:00 to 16:00 from Monday to Friday. Employees should complete 40 hours per week unless an approved reduced schedule applies.",
+    "relevant_document_ids": [
+      "POL-007"
+    ],
+    "expected_supporting_evidence": "Core working hours are 10:00 to 16:00 from Monday to Friday. Employees should complete 40 hours per week unless an approved reduced schedule applies.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-015",
+    "question": "What is the current policy for attendance?",
+    "expected_answer": "Employees must record arrival and departure in the attendance system. Unplanned absence should be reported to the manager by 09:30. Three unexplained absences may trigger an HR review.",
+    "relevant_document_ids": [
+      "POL-008"
+    ],
+    "expected_supporting_evidence": "Employees must record arrival and departure in the attendance system. Unplanned absence should be reported to the manager by 09:30. Three unexplained absences may trigger an HR review.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-016",
+    "question": "Is attendance subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees must record arrival and departure in the attendance system. Unplanned absence should be reported to the manager by 09:30. Three unexplained absences may trigger an HR review.",
+    "relevant_document_ids": [
+      "POL-008"
+    ],
+    "expected_supporting_evidence": "Employees must record arrival and departure in the attendance system. Unplanned absence should be reported to the manager by 09:30. Three unexplained absences may trigger an HR review.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-017",
+    "question": "What is the current policy for travel reimbursement?",
+    "expected_answer": "Pre-approved domestic travel is reimbursed for economy transport, reasonable lodging, and meals up to INR 2,000 per day. International travel requires director approval. Original receipts are due within 15 days.",
+    "relevant_document_ids": [
+      "POL-009"
+    ],
+    "expected_supporting_evidence": "Pre-approved domestic travel is reimbursed for economy transport, reasonable lodging, and meals up to INR 2,000 per day. International travel requires director approval. Original receipts are due within 15 days.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-018",
+    "question": "Is travel reimbursement subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Pre-approved domestic travel is reimbursed for economy transport, reasonable lodging, and meals up to INR 2,000 per day. International travel requires director approval. Original receipts are due within 15 days.",
+    "relevant_document_ids": [
+      "POL-009"
+    ],
+    "expected_supporting_evidence": "Pre-approved domestic travel is reimbursed for economy transport, reasonable lodging, and meals up to INR 2,000 per day. International travel requires director approval. Original receipts are due within 15 days.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-019",
+    "question": "What is the current policy for food reimbursement?",
+    "expected_answer": "Food reimbursement is limited to approved overtime, approved travel, or client meetings. Maximum reimbursement is INR 750 per occasion and requires a receipt plus cost-centre approval.",
+    "relevant_document_ids": [
+      "POL-010"
+    ],
+    "expected_supporting_evidence": "Food reimbursement is limited to approved overtime, approved travel, or client meetings. Maximum reimbursement is INR 750 per occasion and requires a receipt plus cost-centre approval.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-020",
+    "question": "Is food reimbursement subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Food reimbursement is limited to approved overtime, approved travel, or client meetings. Maximum reimbursement is INR 750 per occasion and requires a receipt plus cost-centre approval.",
+    "relevant_document_ids": [
+      "POL-010"
+    ],
+    "expected_supporting_evidence": "Food reimbursement is limited to approved overtime, approved travel, or client meetings. Maximum reimbursement is INR 750 per occasion and requires a receipt plus cost-centre approval.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-021",
+    "question": "What is the current policy for employee benefits?",
+    "expected_answer": "Eligible full-time employees receive health insurance, annual health screening, learning allowance, and a transport subsidy. Benefits begin after the 30-day probation completion review.",
+    "relevant_document_ids": [
+      "POL-011"
+    ],
+    "expected_supporting_evidence": "Eligible full-time employees receive health insurance, annual health screening, learning allowance, and a transport subsidy. Benefits begin after the 30-day probation completion review.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-022",
+    "question": "Is employee benefits subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Eligible full-time employees receive health insurance, annual health screening, learning allowance, and a transport subsidy. Benefits begin after the 30-day probation completion review.",
+    "relevant_document_ids": [
+      "POL-011"
+    ],
+    "expected_supporting_evidence": "Eligible full-time employees receive health insurance, annual health screening, learning allowance, and a transport subsidy. Benefits begin after the 30-day probation completion review.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-023",
+    "question": "What is the current policy for health insurance?",
+    "expected_answer": "The basic health insurance plan covers the employee and two dependants with a sum insured of INR 5 lakh. Optional top-up cover may be purchased during annual enrolment.",
+    "relevant_document_ids": [
+      "POL-012"
+    ],
+    "expected_supporting_evidence": "The basic health insurance plan covers the employee and two dependants with a sum insured of INR 5 lakh. Optional top-up cover may be purchased during annual enrolment.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-024",
+    "question": "Is health insurance subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "The basic health insurance plan covers the employee and two dependants with a sum insured of INR 5 lakh. Optional top-up cover may be purchased during annual enrolment.",
+    "relevant_document_ids": [
+      "POL-012"
+    ],
+    "expected_supporting_evidence": "The basic health insurance plan covers the employee and two dependants with a sum insured of INR 5 lakh. Optional top-up cover may be purchased during annual enrolment.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-025",
+    "question": "What is the current policy for performance reviews?",
+    "expected_answer": "Performance reviews occur twice a year in June and December. Each review combines goal achievement, behavioural evidence, and manager feedback. Employees may submit a written response within seven days.",
+    "relevant_document_ids": [
+      "POL-013"
+    ],
+    "expected_supporting_evidence": "Performance reviews occur twice a year in June and December. Each review combines goal achievement, behavioural evidence, and manager feedback. Employees may submit a written response within seven days.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-026",
+    "question": "Is performance reviews subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Performance reviews occur twice a year in June and December. Each review combines goal achievement, behavioural evidence, and manager feedback. Employees may submit a written response within seven days.",
+    "relevant_document_ids": [
+      "POL-013"
+    ],
+    "expected_supporting_evidence": "Performance reviews occur twice a year in June and December. Each review combines goal achievement, behavioural evidence, and manager feedback. Employees may submit a written response within seven days.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-027",
+    "question": "What is the current policy for promotion policy?",
+    "expected_answer": "Promotion consideration requires at least 12 months in the current role and a strong or exceptional result in the latest performance review. The compensation committee approves final grade changes.",
+    "relevant_document_ids": [
+      "POL-014"
+    ],
+    "expected_supporting_evidence": "Promotion consideration requires at least 12 months in the current role and a strong or exceptional result in the latest performance review. The compensation committee approves final grade changes.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-028",
+    "question": "Is promotion policy subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Promotion consideration requires at least 12 months in the current role and a strong or exceptional result in the latest performance review. The compensation committee approves final grade changes.",
+    "relevant_document_ids": [
+      "POL-014"
+    ],
+    "expected_supporting_evidence": "Promotion consideration requires at least 12 months in the current role and a strong or exceptional result in the latest performance review. The compensation committee approves final grade changes.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-029",
+    "question": "What is the current policy for code of conduct?",
+    "expected_answer": "Employees must act respectfully, avoid bribery and harassment, protect confidential information, and disclose conflicts of interest. Suspected misconduct should be reported through the ethics channel.",
+    "relevant_document_ids": [
+      "POL-015"
+    ],
+    "expected_supporting_evidence": "Employees must act respectfully, avoid bribery and harassment, protect confidential information, and disclose conflicts of interest. Suspected misconduct should be reported through the ethics channel.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-030",
+    "question": "Is code of conduct subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees must act respectfully, avoid bribery and harassment, protect confidential information, and disclose conflicts of interest. Suspected misconduct should be reported through the ethics channel.",
+    "relevant_document_ids": [
+      "POL-015"
+    ],
+    "expected_supporting_evidence": "Employees must act respectfully, avoid bribery and harassment, protect confidential information, and disclose conflicts of interest. Suspected misconduct should be reported through the ethics channel.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-031",
+    "question": "What is the current policy for information security?",
+    "expected_answer": "Employees must lock devices when unattended, use approved storage, report lost devices immediately, and do not transfer confidential data to personal accounts. A suspected incident must be reported within one hour.",
+    "relevant_document_ids": [
+      "POL-016"
+    ],
+    "expected_supporting_evidence": "Employees must lock devices when unattended, use approved storage, report lost devices immediately, and do not transfer confidential data to personal accounts. A suspected incident must be reported within one hour.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-032",
+    "question": "Is information security subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees must lock devices when unattended, use approved storage, report lost devices immediately, and do not transfer confidential data to personal accounts. A suspected incident must be reported within one hour.",
+    "relevant_document_ids": [
+      "POL-016"
+    ],
+    "expected_supporting_evidence": "Employees must lock devices when unattended, use approved storage, report lost devices immediately, and do not transfer confidential data to personal accounts. A suspected incident must be reported within one hour.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-033",
+    "question": "What is the current policy for password policy?",
+    "expected_answer": "Passwords must be at least 14 characters and use a unique passphrase. Multi-factor authentication is mandatory for corporate accounts. Passwords must be changed after a suspected compromise, not on a routine arbitrary schedule.",
+    "relevant_document_ids": [
+      "POL-017"
+    ],
+    "expected_supporting_evidence": "Passwords must be at least 14 characters and use a unique passphrase. Multi-factor authentication is mandatory for corporate accounts. Passwords must be changed after a suspected compromise, not on a routine arbitrary schedule.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-034",
+    "question": "Is password policy subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Passwords must be at least 14 characters and use a unique passphrase. Multi-factor authentication is mandatory for corporate accounts. Passwords must be changed after a suspected compromise, not on a routine arbitrary schedule.",
+    "relevant_document_ids": [
+      "POL-017"
+    ],
+    "expected_supporting_evidence": "Passwords must be at least 14 characters and use a unique passphrase. Multi-factor authentication is mandatory for corporate accounts. Passwords must be changed after a suspected compromise, not on a routine arbitrary schedule.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-035",
+    "question": "What is the current policy for data privacy?",
+    "expected_answer": "Personal data may be collected only for identified purposes, retained for approved periods, and shared on a need-to-know basis. Data subject requests must be handled by Privacy within 30 days.",
+    "relevant_document_ids": [
+      "POL-018"
+    ],
+    "expected_supporting_evidence": "Personal data may be collected only for identified purposes, retained for approved periods, and shared on a need-to-know basis. Data subject requests must be handled by Privacy within 30 days.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "HOLD-036",
+    "question": "Is data privacy subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Personal data may be collected only for identified purposes, retained for approved periods, and shared on a need-to-know basis. Data subject requests must be handled by Privacy within 30 days.",
+    "relevant_document_ids": [
+      "POL-018"
+    ],
+    "expected_supporting_evidence": "Personal data may be collected only for identified purposes, retained for approved periods, and shared on a need-to-know basis. Data subject requests must be handled by Privacy within 30 days.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-037",
+    "question": "What is the current policy for it support?",
+    "expected_answer": "Routine IT requests should be logged in the service portal and receive a response within one business day. Critical incidents receive immediate triage. Employees should not bypass support to install unapproved software.",
+    "relevant_document_ids": [
+      "POL-019"
+    ],
+    "expected_supporting_evidence": "Routine IT requests should be logged in the service portal and receive a response within one business day. Critical incidents receive immediate triage. Employees should not bypass support to install unapproved software.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-038",
+    "question": "Is it support subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Routine IT requests should be logged in the service portal and receive a response within one business day. Critical incidents receive immediate triage. Employees should not bypass support to install unapproved software.",
+    "relevant_document_ids": [
+      "POL-019"
+    ],
+    "expected_supporting_evidence": "Routine IT requests should be logged in the service portal and receive a response within one business day. Critical incidents receive immediate triage. Employees should not bypass support to install unapproved software.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-039",
+    "question": "What is the current policy for equipment allocation?",
+    "expected_answer": "Full-time employees receive a standard laptop, monitor, and peripherals based on role. Laptop replacement is every three years or for a documented hardware fault, subject to IT approval.",
+    "relevant_document_ids": [
+      "POL-020"
+    ],
+    "expected_supporting_evidence": "Full-time employees receive a standard laptop, monitor, and peripherals based on role. Laptop replacement is every three years or for a documented hardware fault, subject to IT approval.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-040",
+    "question": "Is equipment allocation subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Full-time employees receive a standard laptop, monitor, and peripherals based on role. Laptop replacement is every three years or for a documented hardware fault, subject to IT approval.",
+    "relevant_document_ids": [
+      "POL-020"
+    ],
+    "expected_supporting_evidence": "Full-time employees receive a standard laptop, monitor, and peripherals based on role. Laptop replacement is every three years or for a documented hardware fault, subject to IT approval.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-041",
+    "question": "What is the current policy for expense approval?",
+    "expected_answer": "Expenses below INR 10,000 require manager approval. Expenses from INR 10,000 to INR 50,000 require manager and finance approval. Expenses above INR 50,000 require director approval in addition to finance.",
+    "relevant_document_ids": [
+      "POL-021"
+    ],
+    "expected_supporting_evidence": "Expenses below INR 10,000 require manager approval. Expenses from INR 10,000 to INR 50,000 require manager and finance approval. Expenses above INR 50,000 require director approval in addition to finance.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-042",
+    "question": "Is expense approval subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Expenses below INR 10,000 require manager approval. Expenses from INR 10,000 to INR 50,000 require manager and finance approval. Expenses above INR 50,000 require director approval in addition to finance.",
+    "relevant_document_ids": [
+      "POL-021"
+    ],
+    "expected_supporting_evidence": "Expenses below INR 10,000 require manager approval. Expenses from INR 10,000 to INR 50,000 require manager and finance approval. Expenses above INR 50,000 require director approval in addition to finance.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-043",
+    "question": "What is the current policy for training and development?",
+    "expected_answer": "Each employee has an annual learning allowance of INR 25,000. Training must be role relevant and approved before enrolment. Certification fees may count toward the allowance if pre-approved.",
+    "relevant_document_ids": [
+      "POL-022"
+    ],
+    "expected_supporting_evidence": "Each employee has an annual learning allowance of INR 25,000. Training must be role relevant and approved before enrolment. Certification fees may count toward the allowance if pre-approved.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-044",
+    "question": "Is training and development subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Each employee has an annual learning allowance of INR 25,000. Training must be role relevant and approved before enrolment. Certification fees may count toward the allowance if pre-approved.",
+    "relevant_document_ids": [
+      "POL-022"
+    ],
+    "expected_supporting_evidence": "Each employee has an annual learning allowance of INR 25,000. Training must be role relevant and approved before enrolment. Certification fees may count toward the allowance if pre-approved.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-045",
+    "question": "What is the current policy for employee grievance?",
+    "expected_answer": "Employees may raise grievances confidentially with their manager, HR, or the ethics channel. HR acknowledges within three working days and aims to conclude review within 20 working days.",
+    "relevant_document_ids": [
+      "POL-023"
+    ],
+    "expected_supporting_evidence": "Employees may raise grievances confidentially with their manager, HR, or the ethics channel. HR acknowledges within three working days and aims to conclude review within 20 working days.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-046",
+    "question": "Is employee grievance subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees may raise grievances confidentially with their manager, HR, or the ethics channel. HR acknowledges within three working days and aims to conclude review within 20 working days.",
+    "relevant_document_ids": [
+      "POL-023"
+    ],
+    "expected_supporting_evidence": "Employees may raise grievances confidentially with their manager, HR, or the ethics channel. HR acknowledges within three working days and aims to conclude review within 20 working days.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-047",
+    "question": "What is the current policy for resignation and notice?",
+    "expected_answer": "Employees must submit resignation in writing and provide 30 calendar days notice. A role critical notice period may be extended to 60 days with written HR and manager approval.",
+    "relevant_document_ids": [
+      "POL-024"
+    ],
+    "expected_supporting_evidence": "Employees must submit resignation in writing and provide 30 calendar days notice. A role critical notice period may be extended to 60 days with written HR and manager approval.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-048",
+    "question": "Is resignation and notice subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "Employees must submit resignation in writing and provide 30 calendar days notice. A role critical notice period may be extended to 60 days with written HR and manager approval.",
+    "relevant_document_ids": [
+      "POL-024"
+    ],
+    "expected_supporting_evidence": "Employees must submit resignation in writing and provide 30 calendar days notice. A role critical notice period may be extended to 60 days with written HR and manager approval.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-049",
+    "question": "What is the current policy for holiday policy?",
+    "expected_answer": "The company observes 12 public holidays and one flexible festival holiday each calendar year. Holiday schedules are published by HR on 15 December for the following year.",
+    "relevant_document_ids": [
+      "POL-025"
+    ],
+    "expected_supporting_evidence": "The company observes 12 public holidays and one flexible festival holiday each calendar year. Holiday schedules are published by HR on 15 December for the following year.",
+    "category": "direct_factual",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "HOLD-050",
+    "question": "Is holiday policy subject to any approval, eligibility, or numerical limit described in the policy?",
+    "expected_answer": "The company observes 12 public holidays and one flexible festival holiday each calendar year. Holiday schedules are published by HR on 15 December for the following year.",
+    "relevant_document_ids": [
+      "POL-025"
+    ],
+    "expected_supporting_evidence": "The company observes 12 public holidays and one flexible festival holiday each calendar year. Holiday schedules are published by HR on 15 December for the following year.",
+    "category": "numerical_or_approval",
+    "difficulty": "medium",
+    "answerable": true,
+    "split": "held_out"
+  },
+  {
+    "id": "DEV-UNANS-001",
+    "question": "What is the company's policy on sabbatical leave?",
+    "expected_answer": "Insufficient evidence: sabbatical leave is not covered in the available documents.",
+    "relevant_document_ids": [],
+    "expected_supporting_evidence": "No relevant source document.",
+    "category": "unanswerable",
+    "difficulty": "easy",
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "id": "DEV-CONFLICT-001",
+    "question": "How many remote-work days are allowed, considering old and current policies?",
+    "expected_answer": "The current policy allows up to two remote days per week with manager approval; the 2022 legacy policy allowed three and is superseded.",
+    "relevant_document_ids": [
+      "POL-005"
+    ],
+    "expected_supporting_evidence": "POL-005 Remote Work states two days and identifies the 2022 three-day policy as superseded.",
+    "category": "conflicting_policy",
+    "difficulty": "hard",
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "id": "DEV-MULTI-001",
+    "question": "When can a full-time employee travel for work and what approvals are required for expenses?",
+    "expected_answer": "Travel must be pre-approved, with domestic transport, lodging and meals reimbursed subject to limits; expense thresholds require manager, finance or director approval.",
+    "relevant_document_ids": [
+      "POL-009",
+      "POL-021"
+    ],
+    "expected_supporting_evidence": "POL-009 Travel Reimbursement and POL-021 Expense Approval.",
+    "category": "multi_document",
+    "difficulty": "hard",
+    "answerable": true,
+    "split": "development"
+  }
+]
