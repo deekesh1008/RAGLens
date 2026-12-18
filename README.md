@@ -30,7 +30,7 @@ Copy-Item .env.example .env
 Add your Groq API key to the `.env` file.
 
 ```env
-GROQ_API_KEY=your_api_key
+GROQ_API_KEY=your_api_key (enter your key  whoever running the project ) 
 GROQ_MODEL=qwen/qwen3.8-27b
 EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 CHUNK_SIZE=500
